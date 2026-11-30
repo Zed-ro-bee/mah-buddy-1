@@ -1086,3 +1086,5 @@ html[data-theme="dark"]{color-scheme:dark;}
   body.mb-ai-empty .mb-home { min-height: calc(100dvh - 60px); }
   body.mb-ai-empty .mb-hero-minimal { padding-top: 22px; }
 }
+.mb-setting.link{appearance:none;border:0;width:100%;text-align:left;font:inherit;cursor:pointer;background:transparent;color:inherit;}
+html[data-theme="dark"]{color-scheme:dark;}
