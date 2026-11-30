@@ -206,9 +206,9 @@ function HistoryDrawer({ history, onSelect, onNew, onClose, onSettings, onDelete
     <button className="mb-drawer-new-chat" onClick={onNew}><Icon name="plus" size={18}/> New chat</button>
     <div className="mb-history-section-title">WORKSPACE</div>
     <nav className="mb-side-navigation" aria-label="Main navigation">
+      <a className="mb-side-link" href="/study"><Icon name="home" size={18}/> Home</a>
       <a className="mb-side-link active" href="/"><Icon name="message" size={18}/> AI Assistance</a>
-      <a className="mb-side-link" href="/study"><Icon name="book" size={18}/> Study</a>
-      <a className="mb-side-link" href="/library"><Icon name="library" size={18}/> Library & Resources</a>
+      <a className="mb-side-link" href="/library"><Icon name="library" size={18}/> Resources</a>
     </nav>
     <div className="mb-history-section-title">YOUR ACCOUNT</div>
     <nav className="mb-side-navigation mb-side-account" aria-label="Account navigation">
@@ -633,7 +633,7 @@ export default function MahBuddyV3Home() {
   return <>
     
     <div className="mb-shell"><div className="mb-home">
-      <header className="mb-header"><button className="mb-icon-btn" onClick={() => setDrawer(true)} aria-label="Open navigation"><Icon name="menu"/></button><div className="mb-brand"><Mark size={32}/><strong>Mah Buddy</strong></div><button className="mb-icon-btn" onClick={newChat} aria-label="New chat" title="New chat"><Icon name="plus"/></button><button className="mb-icon-btn" onClick={() => setSettings(true)} aria-label="Settings"><Icon name="settings"/></button></header>
+      <header className="mb-header"><button className="mb-icon-btn" onClick={() => setDrawer(true)} aria-label="Open navigation" title="Open navigation"><Icon name="menu"/></button><div className="mb-brand"><Mark size={32}/><strong>Mah Buddy</strong></div><button className="mb-icon-btn" onClick={newChat} aria-label="New chat" title="New chat"><Icon name="plus"/></button></header>
       <main className="mb-content">
         {messages.length === 0 ? <div className="mb-hero mb-hero-minimal"><h1>Hey there.</h1></div> : <div className="mb-chat">{messages.map((message, index) => <div className={`mb-msg ${message.role}`} key={index}>{message.role === "assistant" && <Mark size={30}/>}<div className="mb-msg-body"><span className="mb-msg-label">{message.role === "assistant" ? "Mah Buddy" : "You"}</span>{message.attachment && <div className="mb-attachment-card"><span>📎</span><div><strong>{message.attachment.name}</strong><small>{message.attachment.type || "File"}</small></div></div>}{message.role === "assistant" ? <div className="mb-answer-card"><MarkdownAnswer content={message.content}/></div> : <div className="mb-user-bubble"><p>{message.content}</p></div>}{message.role === "assistant" && <div className="mb-answer-actions"><button onClick={() => copyAnswer(message.content)} aria-label="Copy answer"><Icon name="copy" size={15}/> Copy</button><button onClick={() => listenTo(message.content)} aria-label="Listen to answer"><Icon name="volume" size={15}/> Listen</button><button onClick={() => explainMore(message.content)} disabled={busy} aria-label="Explain more"><Icon name="spark" size={15}/> Explain more</button></div>}</div></div>)}{busy && <div className="mb-msg assistant"><Mark size={30}/><div className="mb-msg-body"><span className="mb-msg-label">Mah Buddy</span><div className="mb-thinking"><i/><i/><i/></div></div></div>}<div ref={bottom}/></div>}
       </main>
