@@ -234,4 +234,66 @@ const css = `
 @media(min-width:700px){.resources-page{padding-left:28px;padding-right:28px}.resources-hero{min-height:250px}.subject-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.subject-main{padding:16px}.subject-actions{grid-template-columns:1fr}.tools-strip{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:20px;padding:25px}.tools-copy p{margin-bottom:0}.tool-actions{gap:12px}.learning-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.learning-card{align-items:flex-start}.learning-card>svg{margin-left:auto}.note-row{padding:18px}}
 @media(max-width:420px){.resources-page{padding-left:13px;padding-right:13px}.resources-hero{padding:22px 18px;min-height:235px}.hero-copy{max-width:100%}.hero-copy h1{font-size:34px}.hero-copy p{max-width:235px;font-size:11px}.hero-art{right:-42px;opacity:.42}.section-note{display:none}.subject-grid{gap:8px}.subject-main{gap:8px;padding:11px 9px}.subject-icon{width:34px;height:34px;flex-basis:34px;border-radius:11px}.subject-copy strong{font-size:11px}.subject-copy small{font-size:9px}.tools-strip{padding:16px}.tool-actions{gap:7px}.tool-card{padding:10px}.tool-card b{font-size:11px}.section-heading h2{font-size:22px}.upload-top{padding:9px}.upload-top span{display:none}}
 @media(prefers-reduced-motion:reduce){.subject-card{transition:none}}
+
+/* Desktop resource workspace refinement */
+@media(min-width:1100px){
+.resources-page{padding-left:clamp(32px,5vw,76px);padding-right:clamp(32px,5vw,76px);padding-bottom:80px}
+.resources-header,.resources-hero,.search-row,.subject-section,.personal-section,.open-learning,.recent-section,.tools-strip{max-width:1180px}
+.resources-header{height:76px}
+.resources-hero{min-height:310px;margin-top:34px;margin-bottom:26px;border-radius:30px;padding:48px 54px}
+.hero-copy{max-width:650px}
+.hero-copy h1{font-size:clamp(48px,4.4vw,64px);margin-top:19px}
+.hero-copy p{font-size:14px;max-width:470px}
+.hero-art{right:7%;width:35%;transform:scale(1.18)}
+.search-row{margin-bottom:46px}
+.search-box{height:56px;border-radius:16px;padding:0 18px}
+.search-box input{font-size:14px}
+.filter-button{width:56px;flex-basis:56px;border-radius:16px}
+.subject-section,.personal-section,.open-learning,.recent-section{margin-bottom:48px}
+.section-heading{margin-bottom:20px}
+.section-heading h2,.tools-copy h2{font-size:30px}
+.section-kicker{font-size:10px}
+.subject-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.subject-main{padding:20px;gap:14px}
+.subject-icon{width:48px;height:48px;flex-basis:48px;border-radius:15px}
+.subject-copy strong{font-size:14px}
+.subject-copy small{font-size:11px}
+.subject-actions{padding:12px 16px 16px}
+.subject-actions button{font-size:11px;padding:11px 12px}
+.tools-strip{padding:32px 36px;border-radius:25px;grid-template-columns:1fr 1fr;gap:36px;margin-bottom:48px}
+.tools-copy h2{font-size:29px}
+.tools-copy p{font-size:13px;max-width:400px}
+.tool-actions{gap:14px}
+.tool-card{padding:20px;border-radius:17px;gap:10px}
+.tool-card>span{width:40px;height:40px;border-radius:12px}
+.tool-card b{font-size:14px}
+.tool-card small{font-size:11px}
+.library-tabs{gap:9px;padding-bottom:16px}
+.library-tabs button{font-size:12px;padding:11px 17px}
+.library-list,.saved-panel,.recent-list{border-radius:21px}
+.note-row{padding:22px 24px;gap:16px}
+.file-icon{width:44px;height:44px;flex-basis:44px;border-radius:14px}
+.note-content>strong{font-size:14px}
+.note-content>small{font-size:10px}
+.note-content p{font-size:12px;max-width:800px}
+.note-actions button{font-size:11px}
+.saved-intro{padding:20px 24px}
+.saved-intro strong{font-size:14px}
+.saved-intro small{font-size:11px}
+.learning-grid{gap:14px}
+.learning-card{padding:20px;border-radius:18px;gap:14px;min-height:128px}
+.learning-mark{width:44px;height:44px;flex-basis:44px}
+.learning-meta strong{font-size:14px}
+.learning-meta p{font-size:11px}
+.source-note,.privacy-note{font-size:10px}
+.recent-row{padding:17px 20px}
+.recent-row strong{font-size:13px}
+.recent-row small{font-size:10px}
+}
+@media(min-width:1450px){
+.resources-page{padding-left:7vw;padding-right:7vw}
+.resources-header,.resources-hero,.search-row,.subject-section,.personal-section,.open-learning,.recent-section,.tools-strip{max-width:1280px}
+.subject-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
 `;
