@@ -153,7 +153,7 @@ const css = `
 }
 
 `;
-const css = \`
+const css = `
 .resources-page{min-height:100dvh;background:var(--mb-ink,#141916);color:var(--mb-cloud,#F0F4F0);padding:0 20px 110px;font-family:Inter,system-ui,sans-serif}
 .resources-header{height:66px;max-width:920px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(220,240,228,.08)}
 .brand-back{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}.brand-back>span:last-child{display:flex;flex-direction:column;gap:3px}.brand-back strong{font-size:15px;letter-spacing:-.04em}.brand-back small{font-size:8px;letter-spacing:.14em;color:var(--mb-muted,#A0ACA3);font-weight:750}.brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(155,232,244,.14);background:#1c2821;border-radius:11px;color:var(--mb-cyan,#9BE8F4)}
